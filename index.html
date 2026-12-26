@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Music Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="player">
+    <h1>My Music Player</h1>
+    <img id="cover" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500" alt="Album cover">
+    <h2 id="title">No song selected</h2>
+    <p id="artist"></p>
+    <audio id="audio" preload="metadata"></audio>
+
+    <input type="range" id="progress" min="0" max="100" step="0.1" value="0" aria-label="Seek">
+    <div class="time"><span id="current-time">0:00</span><span id="duration">0:00</span></div>
+
+    <div class="controls">
+      <button id="prev" aria-label="Previous song">⏮</button>
+      <button id="play" aria-label="Play">▶</button>
+      <button id="next" aria-label="Next song">⏭</button>
+    </div>
+
+    <label>Volume
+      <input type="range" id="volume" min="0" max="1" step="0.01" value="0.7">
+    </label>
+
+    <form id="search">
+      <input type="search" id="query" placeholder="Gaane ya singer ka naam" required>
+      <button>Search</button>
+    </form>
+    <p id="status" role="status"></p>
+    <ol id="playlist"></ol>
+    <p>Full songs from Audius, previews from Apple Music</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
